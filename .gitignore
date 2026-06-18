@@ -9,7 +9,6 @@
 # .terraform.lock.hcl
 
 azurerm_nsg/
-azurerm_nsg-assosiation/
 azurerm_pip/
 azurerm_peering/
 azurerm_nsg-association/

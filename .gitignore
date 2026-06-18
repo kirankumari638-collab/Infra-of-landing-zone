@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+
+# State files
+*.tfstate
+*.tfstate.*
+
+# Optional lock file
+# .terraform.lock.hcl
+
+azurerm_nsg/
+azurerm_nsg-assosiation/
+azurerm_pip/
+azurerm_peering/
+azurerm_nsg-association/
+azurerm_subnets/
